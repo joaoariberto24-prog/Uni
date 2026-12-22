@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVAERA – Consultoria e Participações | Luanda, Angola</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="Consultoria empresarial, assessoria financeira e investimentos estratégicos em Luanda, Angola.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071A36;--gold:#C8A653;--silver:#BFC5CC;--white:#fff;--soft:#f3f4f5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font:400 1rem/1.65 Inter,system-ui,sans-serif;background:#fff;color:var(--navy);overflow-x:hidden}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:500;line-height:1.18;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,4.2vw,3.4rem);max-width:19ch}h2{font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:1rem}h3{font-size:1.2rem;font-weight:700;margin-bottom:.6rem}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1140px,100% - 2rem);margin:auto}section{margin-top:2.5rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:30;background:#fff}
+header{position:fixed;inset:.75rem .75rem auto;z-index:20;color:#fff;border-radius:18px;transition:background .3s}
+header.solid,header.open{background:var(--navy)}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;min-height:84px}
+.brand{display:block;width:120px;height:auto}
+.side{display:flex;gap:1.8rem;font-size:.9rem}.side a{border-bottom:2px solid transparent;transition:.25s}.side a:hover,.side a.on{color:var(--gold);border-color:var(--gold)}
+#menu{display:none;background:none;border:0;color:#fff;font-size:1.6rem}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:40px;border:1px solid var(--gold);font-weight:600;font-size:.9rem;transition:transform .25s}.btn:hover{transform:translateY(-3px)}.gold{background:var(--gold);color:var(--navy)}
+.hero{position:relative;isolation:isolate;overflow:hidden;margin:.75rem;border-radius:22px;min-height:min(820px,calc(100vh - 1.5rem));display:flex;align-items:flex-end;color:#fff;background:var(--navy);padding:9rem 0 1.5rem}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071a36f0,#071a3666),linear-gradient(#071a36aa,transparent 40%)}
+h1:after{content:"";display:block;width:90px;border-top:2px solid var(--gold);margin-top:1rem}
+.lead{max-width:54ch;margin:1rem 0 1.5rem;color:#e4e7eb}.actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:3.5rem}.chips a{background:#fff;color:var(--navy);border-radius:14px;padding:1rem 1.2rem;font-weight:600;font-size:.85rem}.chips a+a{background:#ffffff26;color:#fff}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.trio article{background:var(--soft);border-radius:18px;padding:1.5rem;display:flex;flex-direction:column;transition:translate .3s}.trio article:hover{translate:0 -6px}.trio article.g{background:var(--gold)}
+.trio p{font-size:.92rem;margin-bottom:.7rem}.trio .pic{margin-top:auto}.g .pic{clip-path:polygon(0 0,38% 0,50% 18%,62% 0,100% 0,100% 38%,86% 50%,100% 62%,100% 100%,0 100%)}
+.pic,.thumb{display:block;width:100%;height:auto;object-fit:cover;border-radius:14px;transition:transform .5s}article:hover .pic,article:hover .thumb{transform:scale(1.03)}
+.soft{background:var(--soft);border-radius:22px;padding:3.5rem 1.5rem}.mid{text-align:center;max-width:720px;margin:0 auto 2rem}
+.svcs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.svc{position:relative;background:#fff;border-radius:18px;padding:.6rem .6rem 4rem;transition:box-shadow .3s}.svc:hover{box-shadow:0 16px 32px #071a3622}
+.ph{position:relative;overflow:hidden;border-radius:14px;margin-bottom:1rem}.ph .thumb{aspect-ratio:3/4}.ph b{position:absolute;top:.8rem;left:.8rem;background:var(--gold);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:.85rem}
+.svc h3,.svc p,.svc ul{margin-inline:.7rem}.svc p{font-size:.92rem}.svc ul{margin-top:.8rem;margin-left:1.8rem;font-size:.88rem}
+.arrow{position:absolute;right:1rem;bottom:1rem;width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;transition:.25s}.arrow:hover{background:var(--gold)}
+.dark{background:var(--navy);color:#fff;border-radius:22px 22px 22px 0;padding:3.5rem 2rem;position:relative}.dark:after{content:"";position:absolute;left:0;top:100%;border-top:20px solid var(--navy);border-right:32px solid transparent}
+.dark>h2{max-width:18ch}.dark>p{max-width:60ch;color:var(--silver)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}.grid>div{border:1px solid #ffffff2e;background:#ffffff0d;border-radius:14px;padding:1.3rem;font-size:.9rem;transition:translate .3s,border-color .3s}.grid>div:hover{translate:0 -5px;border-color:var(--gold)}.grid h3{font-size:1rem}
+.values{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem}.values span{background:var(--soft);border-top:3px solid var(--gold);border-radius:10px;padding:1.2rem .3rem;text-align:center;font-weight:600;font-size:.88rem}
+.banner{position:relative;border-radius:18px;overflow:hidden;color:#fff;background:var(--navy)}.banner .pic{height:340px;border-radius:0;opacity:.45}.banner div{position:absolute;inset:auto 1.5rem 1.5rem;display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}.banner p{font:500 1.5rem/1.3 Manrope,sans-serif;max-width:24ch}
+.contact{display:grid;grid-template-columns:1fr 1fr;border:1px solid #e1e4e8;border-radius:20px;padding:.6rem;gap:1.5rem}.contact>div:first-child{padding:1.8rem}.contact>.ph{margin:0}.contact .ph .pic{height:100%;min-height:280px}
+address{font-style:normal;margin-top:1rem;overflow-wrap:anywhere}address p{padding:.5rem 0;border-bottom:1px solid #e1e4e8}address .btn{margin-top:1.2rem}
+footer{background:var(--navy);color:var(--silver);margin-top:3rem;padding:3rem 0 2rem;font-size:.9rem}.fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.5rem}.fcols a{display:block}.fcols h3{color:#fff;font-size:1rem}.brand-foot{width:190px;height:auto}
+.base{border-top:1px solid #ffffff26;margin-top:2rem;padding-top:1.2rem;font-size:.8rem}.base a{text-decoration:underline}
+#dot,#ring{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:99;display:none}#dot{width:7px;height:7px;margin:-3.5px;background:var(--gold);box-shadow:0 0 0 1px var(--navy)}
+#ring{width:34px;height:34px;margin:-17px;border:1.5px solid var(--gold);box-shadow:0 0 0 1px #071a3666;transition:width .2s,height .2s,margin .2s,background .2s}#ring.link{width:52px;height:52px;margin:-26px;background:#c8a65326}#ring.card{width:46px;height:46px;margin:-23px}
+.cur,.cur *{cursor:none!important}.cur #dot,.cur #ring{display:block}
+@media(max-width:1000px){#menu{display:block}.side,.bar>.btn{display:none}.open .side{display:flex;flex-direction:column;gap:.8rem;width:100%;order:3;padding-bottom:1.2rem}
+.trio,.svcs{grid-template-columns:1fr 1fr}.grid,.fcols{grid-template-columns:1fr 1fr}.values{grid-template-columns:repeat(3,1fr)}.contact{grid-template-columns:1fr}}
+@media(max-width:600px){.trio,.svcs,.grid,.fcols,.chips{grid-template-columns:1fr}.values{grid-template-columns:1fr 1fr}.chips{margin-top:2rem}.ph .thumb{aspect-ratio:4/3}.dark{padding:2.5rem 1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+<header><div class="wrap bar"><a href="#home" aria-label="NOVAERA, início"><img class="brand" src="logo.png" width="1065" height="621" alt="NOVAERA – Consultoria e Participações"></a><nav class="side" aria-label="Principal"><a href="#home">Início</a><a href="#about">Sobre Nós</a><a href="#services">Nossos Serviços</a><a href="#why">Porquê a NOVAERA</a><a href="#contact">Contactos</a></nav>
+<a class="btn gold" href="#contact">Entre em Contacto</a><button id="menu" aria-label="Abrir ou fechar o menu" aria-expanded="false">&#9776;</button></div></header>
+<main id="main">
+<section class="hero" id="home"><img class="bg" src="https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?auto=format&amp;fit=crop&amp;w=1200&amp;h=675&amp;q=70" srcset="https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?auto=format&amp;fit=crop&amp;w=480&amp;h=270&amp;q=70 480w, https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?auto=format&amp;fit=crop&amp;w=800&amp;h=450&amp;q=70 800w, https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?auto=format&amp;fit=crop&amp;w=1200&amp;h=675&amp;q=70 1200w, https://images.unsplash.com/photo-1743172140481-5c7044dd23d6?auto=format&amp;fit=crop&amp;w=1920&amp;h=1080&amp;q=70 1920w" sizes="100vw" width="1200" height="675" alt="Vista urbana de Luanda sob um céu nublado" fetchpriority="high" decoding="async"><div class="wrap"><h1>Pensamos Estrategicamente. Criamos Valor. Impulsionamos o Crescimento.</h1><p class="lead">A NOVAERA oferece soluções de consultoria empresarial, assessoria financeira e investimentos estratégicos para impulsionar negócios, identificar oportunidades e promover um crescimento sustentável.</p>
+<div class="actions"><a class="btn gold" href="#services">Conheça os Nossos Serviços ↗</a><a class="btn" href="#contact">Fale Connosco</a></div>
+<div class="chips"><a href="#services">Consultoria Empresarial e Gestão</a><a href="#services">Consultoria Financeira e Investimentos</a><a href="#services">Desenvolvimento de Negócios e Parcerias</a></div></div></section>
+<section id="about"><div class="wrap trio"><article class="reveal"><h2>Construímos Negócios. Criamos Valor.</h2><p>A NOVAERA – Consultoria e Participações é uma empresa angolana orientada para a consultoria empresarial, gestão, investimentos estratégicos e desenvolvimento de negócios.</p><p>Apoiamos organizações na melhoria do seu desempenho, na identificação de oportunidades e na implementação de soluções que promovam o crescimento sustentável.</p><p>Com sede proposta em Luanda, Angola, procuramos estabelecer parcerias estratégicas e contribuir para o desenvolvimento do tecido empresarial angolano.</p><img class="pic" src="https://images.unsplash.com/photo-1676379631346-6688e1408dcf?auto=format&amp;fit=crop&amp;w=1200&amp;h=900&amp;q=70" srcset="https://images.unsplash.com/photo-1676379631346-6688e1408dcf?auto=format&amp;fit=crop&amp;w=480&amp;h=360&amp;q=70 480w, https://images.unsplash.com/photo-1676379631346-6688e1408dcf?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70 800w, https://images.unsplash.com/photo-1676379631346-6688e1408dcf?auto=format&amp;fit=crop&amp;w=1200&amp;h=900&amp;q=70 1200w, https://images.unsplash.com/photo-1676379631346-6688e1408dcf?auto=format&amp;fit=crop&amp;w=1920&amp;h=1440&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 560px" width="1200" height="900" alt="Edifícios altos, um azul e um branco, em Luanda" loading="lazy" decoding="async"></article>
+<article class="g reveal"><h3>Missão</h3><p>Prestar serviços de consultoria empresarial e desenvolver investimentos estratégicos, oferecendo soluções inovadoras, eficientes e sustentáveis que contribuam para o crescimento dos clientes, parceiros e da economia angolana.</p><img class="pic" src="https://images.unsplash.com/photo-1586430997936-03e767ec64e2?auto=format&amp;fit=crop&amp;w=1200&amp;h=900&amp;q=70" srcset="https://images.unsplash.com/photo-1586430997936-03e767ec64e2?auto=format&amp;fit=crop&amp;w=480&amp;h=360&amp;q=70 480w, https://images.unsplash.com/photo-1586430997936-03e767ec64e2?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70 800w, https://images.unsplash.com/photo-1586430997936-03e767ec64e2?auto=format&amp;fit=crop&amp;w=1200&amp;h=900&amp;q=70 1200w, https://images.unsplash.com/photo-1586430997936-03e767ec64e2?auto=format&amp;fit=crop&amp;w=1920&amp;h=1440&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 560px" width="1200" height="900" alt="Fachada de um edifício a preto e branco" loading="lazy" decoding="async"></article><article class="reveal"><h3>Visão</h3><p>Ser uma empresa de referência em Angola e no mercado internacional, reconhecida pela excelência dos seus serviços, pela capacidade de gestão e pela realização de investimentos sólidos e sustentáveis.</p><img class="pic" src="https://images.unsplash.com/photo-1762427354251-f008b64dbc32?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70" srcset="https://images.unsplash.com/photo-1762427354251-f008b64dbc32?auto=format&amp;fit=crop&amp;w=480&amp;h=360&amp;q=70 480w, https://images.unsplash.com/photo-1762427354251-f008b64dbc32?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70 800w" sizes="(max-width:860px) 100vw, 360px" width="800" height="600" alt="Documento com gráficos de barras e circulares" loading="lazy" decoding="async"></article></div></section>
+<section id="services"><div class="wrap soft"><div class="mid reveal"><h2>Competência ao Serviço do Crescimento Empresarial.</h2><p>Aliamos visão estratégica, competência financeira e conhecimento empresarial para ajudar as organizações a tomar melhores decisões e a alcançar os seus objectivos.</p></div><div class="svcs"><article class="svc"><div class="ph"><img class="thumb" src="https://images.unsplash.com/photo-1562859422-29f5c0f4b24d?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" srcset="https://images.unsplash.com/photo-1562859422-29f5c0f4b24d?auto=format&amp;fit=crop&amp;w=480&amp;h=320&amp;q=70 480w, https://images.unsplash.com/photo-1562859422-29f5c0f4b24d?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1562859422-29f5c0f4b24d?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70 1200w, https://images.unsplash.com/photo-1562859422-29f5c0f4b24d?auto=format&amp;fit=crop&amp;w=1920&amp;h=1280&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 360px" width="1200" height="800" alt="Edifício branco de vários andares em Luanda" loading="lazy" decoding="async"><b>01</b></div><h3>Consultoria Empresarial e Gestão</h3><p>Apoiamos empresas no fortalecimento das suas estruturas organizacionais, na melhoria das práticas de gestão e no desenvolvimento de estratégias orientadas para resultados.</p><ul><li>Planeamento Estratégico</li><li>Elaboração de Planos de Negócios</li><li>Estudos de Mercado</li><li>Diagnóstico Organizacional</li><li>Reestruturação Empresarial</li><li>Gestão Administrativa</li></ul><a class="arrow" href="#contact" aria-label="Entre em Contacto sobre Consultoria Empresarial e Gestão">↗</a></article><article class="svc"><div class="ph"><img class="thumb" src="https://images.unsplash.com/photo-1762427354397-854a52e0ded7?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" srcset="https://images.unsplash.com/photo-1762427354397-854a52e0ded7?auto=format&amp;fit=crop&amp;w=480&amp;h=320&amp;q=70 480w, https://images.unsplash.com/photo-1762427354397-854a52e0ded7?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1762427354397-854a52e0ded7?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70 1200w, https://images.unsplash.com/photo-1762427354397-854a52e0ded7?auto=format&amp;fit=crop&amp;w=1920&amp;h=1280&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 360px" width="1200" height="800" alt="Secretária com calculadora, gráficos e lápis" loading="lazy" decoding="async"><b>02</b></div><h3>Consultoria Financeira e Investimentos</h3><p>Prestamos assessoria financeira, análise de investimentos e orientação estratégica para apoiar decisões empresariais mais seguras e sustentáveis.</p><ul><li>Planeamento Financeiro</li><li>Análise Económica e Financeira</li><li>Elaboração de Orçamentos</li><li>Estudos de Viabilidade</li><li>Avaliação de Projectos</li><li>Análise de Riscos de Investimento</li></ul><a class="arrow" href="#contact" aria-label="Entre em Contacto sobre Consultoria Financeira e Investimentos">↗</a></article><article class="svc"><div class="ph"><img class="thumb" src="https://images.unsplash.com/photo-1743172086091-b95acd708315?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" srcset="https://images.unsplash.com/photo-1743172086091-b95acd708315?auto=format&amp;fit=crop&amp;w=480&amp;h=320&amp;q=70 480w, https://images.unsplash.com/photo-1743172086091-b95acd708315?auto=format&amp;fit=crop&amp;w=800&amp;h=533&amp;q=70 800w, https://images.unsplash.com/photo-1743172086091-b95acd708315?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70 1200w, https://images.unsplash.com/photo-1743172086091-b95acd708315?auto=format&amp;fit=crop&amp;w=1920&amp;h=1280&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 360px" width="1200" height="800" alt="Via elevada junto à água, em Luanda" loading="lazy" decoding="async"><b>03</b></div><h3>Desenvolvimento de Negócios e Parcerias</h3><p>Identificamos oportunidades de negócio, promovemos parcerias estratégicas e apoiamos empresas na expansão das suas actividades comerciais.</p><ul><li>Desenvolvimento de Parcerias</li><li>Identificação de Oportunidades de Negócio</li><li>Representação Empresarial</li><li>Expansão de Mercados</li><li>Desenvolvimento de Projectos</li><li>Gestão de Relações Empresariais</li></ul><a class="arrow" href="#contact" aria-label="Entre em Contacto sobre Desenvolvimento de Negócios e Parcerias">↗</a></article></div></div></section>
+<section id="why"><div class="wrap dark"><h2 class="reveal">O Seu Parceiro Estratégico para Crescer.</h2><p class="reveal">Acreditamos que o sucesso empresarial sustentável resulta de uma visão estratégica, de uma gestão responsável e da capacidade de transformar oportunidades em resultados.</p><div class="grid">
+    <div><h3>Visão Estratégica</h3><p>Enfrentamos os desafios empresariais com uma perspectiva de longo prazo e objectivos bem definidos.</p></div>
+    <div><h3>Excelência Profissional</h3><p>Valorizamos a competência, a responsabilidade e a qualidade em todos os serviços prestados.</p></div>
+    <div><h3>Inovação e Eficiência</h3><p>Promovemos soluções modernas que contribuem para melhorar o desempenho das organizações.</p></div>
+    <div><h3>Parcerias Sustentáveis</h3><p>Construímos relações duradouras baseadas na confiança, transparência e crescimento mútuo.</p></div></div></div></section>
+<section aria-label="Valores"><div class="wrap values reveal"><span>Integridade</span><span>Excelência</span><span>Inovação</span><span>Profissionalismo</span><span>Confiança</span><span>Sustentabilidade</span></div></section>
+<section><div class="wrap banner reveal"><img class="pic" src="https://images.unsplash.com/photo-1682107845065-f89ebccb1523?auto=format&amp;fit=crop&amp;w=1200&amp;h=675&amp;q=70" srcset="https://images.unsplash.com/photo-1682107845065-f89ebccb1523?auto=format&amp;fit=crop&amp;w=480&amp;h=270&amp;q=70 480w, https://images.unsplash.com/photo-1682107845065-f89ebccb1523?auto=format&amp;fit=crop&amp;w=800&amp;h=450&amp;q=70 800w, https://images.unsplash.com/photo-1682107845065-f89ebccb1523?auto=format&amp;fit=crop&amp;w=1200&amp;h=675&amp;q=70 1200w, https://images.unsplash.com/photo-1682107845065-f89ebccb1523?auto=format&amp;fit=crop&amp;w=1920&amp;h=1080&amp;q=70 1920w" sizes="(max-width:860px) 100vw, 560px" width="1200" height="675" alt="Rua vazia ladeada por edifícios altos em Luanda" loading="lazy" decoding="async"><div><p>Consultoria Estratégica. Parcerias de Valor. Crescimento Sustentável.</p><a class="btn gold" href="#contact">Entre em Contacto ↗</a></div></div></section>
+<section id="contact"><div class="wrap contact reveal"><div><h2>Vamos Construir Algo de Valor Juntos.</h2><p>Procura soluções de consultoria empresarial, orientação financeira ou oportunidades de investimento? A NOVAERA está disponível para estabelecer uma ligação consigo.</p><address>
+    <p>Localização: Luanda, Angola</p>
+    <p>Email: <a data-email></a></p>
+    <p>Telefone: <span data-phone></span></p>
+    <p>WhatsApp: <span data-wan></span></p>
+    <a class="btn gold" data-wa target="_blank" rel="noopener">Fale Connosco</a>
+  </address></div><div class="ph"><img class="pic" src="https://images.unsplash.com/photo-1520709087497-0749666fe1d2?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70" srcset="https://images.unsplash.com/photo-1520709087497-0749666fe1d2?auto=format&amp;fit=crop&amp;w=480&amp;h=360&amp;q=70 480w, https://images.unsplash.com/photo-1520709087497-0749666fe1d2?auto=format&amp;fit=crop&amp;w=800&amp;h=600&amp;q=70 800w" sizes="(max-width:860px) 100vw, 360px" width="800" height="600" alt="Vista aérea de casas junto à água" loading="lazy" decoding="async"></div></div></section>
+</main>
+<footer><div class="wrap"><div class="fcols"><div><img class="brand-foot" src="logo.png" width="1065" height="621" alt="NOVAERA – Consultoria e Participações" loading="lazy"><p>Luanda, Angola</p></div>
+<div><h3>Serviços</h3><a href="#services">Consultoria Empresarial e Gestão</a><a href="#services">Consultoria Financeira e Investimentos</a><a href="#services">Desenvolvimento de Negócios e Parcerias</a></div><div><h3>Navegação</h3><a href="#home">Início</a><a href="#about">Sobre Nós</a><a href="#services">Nossos Serviços</a><a href="#why">Porquê a NOVAERA</a><a href="#contact">Contactos</a></div>
+<div><h3>Contactos</h3><a data-email></a><span data-phone></span></div></div>
+<div class="base"><p>&copy; <span id="year"></span> NOVAERA – Consultoria e Participações. Todos os direitos reservados.</p><p class="credits">Fotografias no Unsplash: <a href="https://unsplash.com/photos/a-cityscape-is-under-a-cloudy-blue-sky-P84xh3q3ccE" target="_blank" rel="noopener">Shawn Clark</a>, <a href="https://unsplash.com/photos/a-tall-blue-building-sitting-next-to-a-tall-white-building-9CV5b_69ZLs" target="_blank" rel="noopener">Kuiza Dizaya</a>, <a href="https://unsplash.com/photos/white-high-rise-building-glhVDncQmhE" target="_blank" rel="noopener">Hermenegildo Sebastião</a>, <a href="https://unsplash.com/photos/desk-with-calculator-charts-and-pencil-dspKrJYp644" target="_blank" rel="noopener">Cht Gsml</a>, <a href="https://unsplash.com/photos/an-elevated-highway-runs-beside-a-body-of-water-bAaSDWmjC7Y" target="_blank" rel="noopener">Shawn Clark</a>, <a href="https://unsplash.com/photos/black-and-white-concrete-building-WzKkaxIpIms" target="_blank" rel="noopener">Balala Agostinho</a>, <a href="https://unsplash.com/photos/an-empty-street-in-a-city-with-tall-buildings-1C88rLU4nkI" target="_blank" rel="noopener">Ruben Cabango</a>, <a href="https://unsplash.com/photos/bar-and-pie-charts-on-a-document-q21XvpB7uQU">Cht Gsml</a>, <a href="https://unsplash.com/photos/aerial-view-of-houses-near-body-of-water-Tri_u7qeqGw">Jorge Sá</a>.</p></div></div></footer>
+<div id="ring" aria-hidden="true"></div><div id="dot" aria-hidden="true"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// ALTERE AQUI OS CONTACTOS
+const EMAIL = "[INSERIR EMAIL OFICIAL]";
+const PHONE = "[INSERIR CONTACTO OFICIAL]";
+const WHATSAPP = "[INSERIR NÚMERO OFICIAL]"; // ex.: 244XXXXXXXXX
+
+const all = s => document.querySelectorAll(s);
+all("[data-email]").forEach(a => { a.textContent = EMAIL; if (EMAIL.includes("@")) a.href = "mailto:" + EMAIL; });
+all("[data-phone]").forEach(e => e.textContent = PHONE);
+all("[data-wan]").forEach(e => e.textContent = WHATSAPP);
+const digits = WHATSAPP.replace(/\D/g, "");
+if (digits) all("[data-wa]").forEach(a => a.href = "https://wa.me/" + digits);
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const root=document.documentElement,$=q=>document.querySelector(q);
+const head=$("header"),menu=$("#menu");
+const open=v=>{head.classList.toggle("open",v);menu.setAttribute("aria-expanded",v)};
+menu.onclick=()=>open(!head.classList.contains("open"));
+all(".side a").forEach(a=>a.addEventListener("click",()=>open(false)));
+root.classList.add("js");
+const fix=()=>head.classList.toggle("solid",scrollY>40);addEventListener("scroll",fix,{passive:true});fix();
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)all(".side a").forEach(a=>a.classList.toggle("on",a.hash=="#"+e.target.id))}),{rootMargin:"-45% 0px -50%"});
+all("section[id]").forEach(e=>spy.observe(e));
+if(window.gsap&&window.ScrollTrigger){gsap.registerPlugin(ScrollTrigger);
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)",()=>{
+gsap.from("h1, .actions .btn, .chips a",{opacity:0,y:24,duration:.7,stagger:.1,clearProps:"all"});
+gsap.from(".hero .bg",{scale:1.15,opacity:0,duration:1.2,clearProps:"all"});
+gsap.utils.toArray(".reveal").forEach(e=>gsap.from(e,{opacity:0,y:30,duration:.7,clearProps:"all",scrollTrigger:{trigger:e,start:"top 88%",once:true}}));
+gsap.from(".svcs>.svc",{opacity:0,y:36,duration:.6,stagger:.15,clearProps:"all",scrollTrigger:{trigger:".svcs",start:"top 85%",once:true}});
+gsap.from(".grid>div",{opacity:0,y:30,duration:.6,stagger:.12,clearProps:"all",scrollTrigger:{trigger:".grid",start:"top 85%",once:true}});});
+addEventListener("load",()=>ScrollTrigger.refresh());}
+if(matchMedia("(pointer:fine) and (hover:hover) and (min-width:861px) and (prefers-reduced-motion:no-preference)").matches){
+const d=$("#dot"),r=$("#ring");let x=0,y=0,a=0,b=0,on=false;
+addEventListener("pointermove",e=>{if(e.pointerType!="mouse")return;x=e.clientX;y=e.clientY;
+if(!on){a=x;b=y;on=true;root.classList.add("cur")}d.style.transform=`translate(${x}px,${y}px)`;
+r.classList.toggle("link",!!e.target.closest("a,button"));r.classList.toggle("card",!!e.target.closest(".svc,.grid>div,.trio>article"))});
+root.addEventListener("mouseleave",()=>{root.classList.remove("cur");on=false});
+(function tick(){a+=(x-a)*.18;b+=(y-b)*.18;r.style.transform=`translate(${a}px,${b}px)`;requestAnimationFrame(tick)})();}
+</script>
+</body>
+</html>
